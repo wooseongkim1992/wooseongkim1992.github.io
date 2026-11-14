@@ -18,3 +18,5 @@ author_profile: true
 ## Work in progress
 
 **Kim, W.**, Lai, W., & Neyer, G. Which uncertainty matters? Employment uncertainty, fertility intention, and intention realization among Swedish employees.
+
+**Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and common mental disorders among Swedish-born and foreign-born women and men in Sweden: A nationwide register-based study.
