@@ -11,7 +11,7 @@ Wooseong Kim is a postdoctoral fellow in the *New World of Work* research group 
 
 He holds a PhD in Sociological Demography from Stockholm University, where he remains affiliated as a researcher at the Stockholm University Demography Unit (SUDA), Department of Sociology. His doctoral thesis, *Unrealized Potential: Overqualification and Its Consequences Among the Children of Immigrants Born in Sweden* (2025), examines the labour market integration of the second-generation children of immigrants in Sweden.
 
-He currently serves as a board member of the Swedish Demographic Association (Svensk Demografisk Förening, SDF) and as an associate editor of the *Nordic Journal of Migration Research* (NJMR). He also reviews for journals including *Advances in Life Course Research*, *BMC Public Health*, *Demographic Research*, *European Sociological Review*, *Genus*, *International Migration Review*, *Journal of Ethnic and Migration Studies*, *Research in Social Stratification and Mobility*, and *Social Forces*.
+He currently serves as vice chair of the Swedish Demographic Association (Svensk Demografisk Förening, SDF) and as an associate editor of the *Nordic Journal of Migration Research* (NJMR). He also reviews for journals including *Advances in Life Course Research*, *BMC Public Health*, *Demographic Research*, *European Sociological Review*, *Genus*, *International Migration Review*, *Journal of Ethnic and Migration Studies*, *Research in Social Stratification and Mobility*, and *Social Forces*.
 
 ## Research
 

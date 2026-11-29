@@ -20,3 +20,7 @@ author_profile: true
 **Kim, W.**, Lai, W., & Neyer, G. Which uncertainty matters? Employment uncertainty, fertility intention, and intention realization among Swedish employees.
 
 **Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and common mental disorders among Swedish-born and foreign-born women and men in Sweden: A nationwide register-based study.
+
+**Kim, W.**, Norlinder, N., Thern, E., Plana-Ripoll, O., Kvart, S., Albin, M., Bodin, T., & Mangot-Sala, L. Do employment conditions moderate the effect of a common mental disorder diagnosis on labor earnings? A nationwide register-based event-cohort study.
+
+**Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and incident myocardial infarction and stroke among Swedish-born and foreign-born women and men in Sweden: A nationwide register-based study.
