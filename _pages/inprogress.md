@@ -15,6 +15,8 @@ author_profile: true
 
 ## Work in progress
 
+Turunen, J., Kallio, J., & **Kim, W.** Who shares? Shared physical custody and socioeconomic resources before and after separation.
+
 **Kim, W.**, & Turunen, J. Post-separation custody arrangements and parental loneliness.
 
 **Kim, W.**, Lai, W., & Neyer, G. Which uncertainty matters? Employment uncertainty, fertility intention, and intention realization among Swedish employees. [Preprint available](https://doi.org/10.17045/STHLMUNI.26088205.V1)
