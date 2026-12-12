@@ -13,9 +13,9 @@ author_profile: true
 
 **Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and incident myocardial infarction and stroke: A register-based cohort study of the Swedish working-age population.
 
-## Work in progress
+Turunen, J., Kallio, J., & **Kim, W.** Who shares? Shared physical custody and socioeconomic resources before and after separation. [Preprint available](https://osf.io/preprints/socarxiv/54tpe_v1)
 
-Turunen, J., Kallio, J., & **Kim, W.** Who shares? Shared physical custody and socioeconomic resources before and after separation.
+## Work in progress
 
 **Kim, W.**, & Turunen, J. Post-separation custody arrangements and parental loneliness.
 
