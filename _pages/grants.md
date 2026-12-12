@@ -13,8 +13,8 @@ author_profile: true
 ## Research grants
 
 **Advanced methods in register-based public health and epidemiological research** (seminar series, preliminary title)<br>
-SFOepi Small Grant, [Strategic Research Area in Epidemiology and Biostatistics (SFOepi)](https://ki.se/en/research/research-areas-centres-and-networks/strategic-research-areas/the-strategic-research-area-in-epidemiology-and-biostatistics-sfoepi), Karolinska Institutet, 2026. SEK 79,600.<br>
-Funding for a seminar series on advanced methods in register-based public health and epidemiological research, co-organized with [Theo Bodin](https://scholar.google.com/citations?user=qDjUGgkAAAAJ&hl=en) and Matteo Bottai.
+SFOepi Small Grant, [Strategic Research Area in Epidemiology and Biostatistics (SFOepi)](https://ki.se/en/research/research-areas-centres-and-networks/strategic-research-areas/the-strategic-research-area-in-epidemiology-and-biostatistics-sfoepi), Karolinska Institutet, 2026. SEK 79,600. Main applicant.<br>
+Funding for a seminar series on advanced methods in register-based public health and epidemiological research, co-organized with [Theo Bodin](https://scholar.google.com/citations?user=qDjUGgkAAAAJ&hl=en) and [Matteo Bottai](https://ki.se/en/people/matteo-bottai).
 
 **Mental health and early career labor market integration among the Swedish-born children of migrants**<br>
 Swedish Research Council (Vetenskapsrådet), 2026–2028. Co-applicant (PI: [Siddartha Aradhya](https://scholar.google.com/citations?user=wrBdyPwAAAAJ&hl=en)). [[Project page]](https://www.vr.se/swecris.html#/project/2025-01645_VR)<br>
