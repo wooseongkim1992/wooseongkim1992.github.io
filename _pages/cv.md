@@ -12,7 +12,7 @@ redirect_from:
 
 ## Current positions
 
-* Postdoctoral Researcher, Unit of Occupational Medicine, Institute of Environmental Medicine, Karolinska Institutet (Supervisor: [Theo Bodin](https://scholar.google.com/citations?user=qDjUGgkAAAAJ&hl=en))
+* Postdoctoral Researcher, Unit of Occupational Medicine, Institute of Environmental Medicine, Karolinska Institutet (Supervisor: [Theo Bodin](https://ki.se/en/people/theo-bodin))
 * Affiliated researcher, Stockholm University Demography Unit (SUDA)
 * Associate Editor, *Nordic Journal of Migration Research* (2026–)
 * Vice Chair, Swedish Demographic Association (Svensk Demografisk Förening, SDF) (November 2026–)
