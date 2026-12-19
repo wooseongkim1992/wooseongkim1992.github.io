@@ -11,7 +11,7 @@ author_profile: true
 
 **Kim, W.**, Norlinder, N., Thern, E., Kvart, S., Albin, M., Bodin, T., & Mangot-Sala, L. Beyond job loss: How previous employment conditions shape the mental health impact of unemployment.
 
-**Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and incident myocardial infarction and stroke: A register-based cohort study of the Swedish working-age population.
+**Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and incident myocardial infarction and stroke: A register-based cohort study of the Swedish working-age population. [Preprint available](https://osf.io/preprints/socarxiv/xvf2a_v1)
 
 Turunen, J., Kallio, J., & **Kim, W.** Who shares? Shared physical custody and socioeconomic resources before and after separation. [Preprint available](https://osf.io/preprints/socarxiv/54tpe_v1)
 
@@ -23,6 +23,6 @@ Turunen, J., Kallio, J., & **Kim, W.** Who shares? Shared physical custody and s
 
 **Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and common mental disorders among Swedish-born and foreign-born women and men in Sweden: A nationwide register-based study.
 
-**Kim, W.**, Norlinder, N., Thern, E., Plana-Ripoll, O., Kvart, S., Albin, M., Bodin, T., & Mangot-Sala, L. Do employment conditions moderate the effect of a common mental disorder diagnosis on labor earnings? A nationwide register-based event-cohort study.
+**Kim, W.**, Norlinder, N., Thern, E., Plana-Ripoll, O., Albin, M., Bodin, T., & Mangot-Sala, L. Do employment conditions moderate the effect of a common mental disorder diagnosis on labor earnings? A nationwide register-based event-cohort study.
 
 **Kim, W.**, Baron, S., Almroth, M., Johansson, G., Bodin, T., Hick, R., & Badarin, K. In-work poverty and incident myocardial infarction and stroke among Swedish-born and foreign-born women and men in Sweden: A nationwide register-based study.
